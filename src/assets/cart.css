@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#cart{
+    @apply w-[300px] h-[400px] bg-purple-700
+}

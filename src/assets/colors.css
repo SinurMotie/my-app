@@ -6,14 +6,8 @@
     @apply text-white
 }
 .color1{
-    @apply bg-[#B2B0E8]
-}
-.color2{
-    @apply bg-[#7A85C1]
-}
-.color3{
-    @apply bg-[#3B38A0]
+    @apply bg-[#a1a19b]
 }
 .color4{
-    @apply bg-[#1A2A80]
+    @apply bg-[#464543]
 }

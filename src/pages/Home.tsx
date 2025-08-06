@@ -6,12 +6,11 @@ import axios from 'axios'
 function Home() {
   const [cart,setcart]=useState<any>([])
   useEffect(()=>{ axios.get('/cars').then((res) => setcart(res.data)).catch((err) => console.log(err)) },[])
-  console.log(cart)
   return (
-    <div id='home'>
+    <div id='home' className='color1'>
       <header id='header' className='txt-color'>
         <h1>BE THE BEST WITH <br/> HONDA</h1>
-        <Link to={'Contact'}><button className='color3'>CONTACT-US</button></Link>
+        <Link to={'Contact'}><button className='color4'>CONTACT-US</button></Link>
       </header>
       <section className='txt-color'>
         <div id='product-main'>

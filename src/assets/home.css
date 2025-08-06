@@ -5,8 +5,12 @@
 #home{
     @apply w-full h-[4000px]
 }
+/* header start ........................................................*/
 #header{
-    @apply w-full h-[15%] bg-red-400 relative z-0
+    @apply w-full h-[15%] relative z-0
+    lg:bg-[url('../../public/bg-main-header/bg-lg.jpg')]
+    sm:bg-[url('../../public/bg-main-header/bg-md.jpg')]
+    bg-[url('../../public/bg-main-header/bg-sm.jpg')]
 }
 #header h1{
     @apply absolute top-[15%] left-[5%] text-4xl
@@ -17,16 +21,20 @@
     xl:w-[10%] lg:w-[12%] md:w-[15%] sm:w-[20%] w-[30%]
 }
 #header button:hover{
-    @apply bg-[#1A2A80] duration-[0.7s]
+    @apply bg-[#797975] duration-[0.7s]
 }
+/* header end ........................................................*/
+/* body start .....................................*/
 #home section{
     @apply w-full h-[85%]
 }
+/* body start .....................................*/
+/* products start ................................................................*/
 #home #product-main{
-    @apply w-full h-[1760px] lg:h-[1000px] sm:h-[980px] bg-green-800 relative
+    @apply w-full h-[1760px] lg:h-[1000px] sm:h-[980px] relative
 }
 #home #product-main h1{
-    @apply absolute text-5xl top-[2%] sm:top-[7%] left-[5%]
+    @apply absolute text-5xl top-[1%] sm:top-[7%] left-[5%]
 }
 #product-display-md{
     @apply md:block hidden
@@ -36,12 +44,12 @@
 }
 #home #product-main #products{
     @apply absolute top-[5%] left-[5%] w-[90%] h-[95%] pl-[10%]
-    flex items-start justify-between flex-wrap overflow-hidden bg-blue-800
+    flex items-start justify-between flex-wrap overflow-hidden
     xl:w-[80%]
     lg:w-[90%] 
     md:w-[85%] md:left-[5%] 
     sm:w-[96%] sm:top-[15%] sm:left-[2%] sm:pl-0 sm:h-[85%]
 }
-
+/* products end ................................................................*/
 
 

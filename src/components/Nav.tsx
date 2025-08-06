@@ -5,13 +5,12 @@ import {Menu, ShoppingCart, User2} from 'lucide-react'
 function Nav() {
   const[menuLeft,setdropdown]=useState<number>(100);
   const[display,setDisplay]=useState<string>('none');
-  const[transition,setTransition]=useState<number>(1);
   const hamBtn = ()=>{
     setDisplay('block') 
     setTimeout(() => {
-      setdropdown(menuLeft => menuLeft === 100 ? 70 : 100);
+      setdropdown(menuLeft => menuLeft === 100 ? 59 : 100);
     }, 100);
-    if (menuLeft === 70) {
+    if (menuLeft === 59) {
       setTimeout(()=>{
         setDisplay('none')
       },1150)
@@ -33,7 +32,7 @@ function Nav() {
         <section id='ham-sec'>
          <Menu onClick={hamBtn}></Menu>
         </section>
-        <section id='ham-menu' className='color4' style={{left:`${menuLeft}%`,display:`${display}`,transition:`${transition}s`}}>
+        <section id='ham-menu' className='color4' style={{left:`${menuLeft}%`,display:`${display}`}}>
           <L to={'/'}><li>HOME</li></L>
           <L to={'Shop'}><li>SHOP</li></L>
           <L to={'Contact'}><li>CONTACT</li></L>

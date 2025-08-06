@@ -6,6 +6,7 @@ import Contact from '../pages/Contact'
 import ShopCard from '../pages/ShopCard'
 import Profile from '../pages/Profile'
 import '../assets/index.css'
+import ProductItem from '../pages/ProductItem'
 function Content() {
   return (
     <div id='content'>
@@ -15,6 +16,7 @@ function Content() {
         <R path='Contact' element={<Contact/>}></R>
         <R path='ShopCard' element={<ShopCard/>}></R>
         <R path='Profile' element={<Profile/>}></R>
+        <R path='ProductItem' element={<ProductItem/>}></R>
       </Routes>
     </div>
   )

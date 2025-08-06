@@ -2,31 +2,39 @@
   "mainCars": [
     { 
      "id": "101",
-     "title": "a title",
+     "title": "Jazz",
      "img" : "https://www.honda.co.uk/content/dam/central/cars/jazz-hybrid/mmc-24ym/Honda-jazz-hybrid-popular-01-1024x576.png/_jcr_content/renditions/c3.png",
-     "price": 60 
+     "price": "60" 
     },
     { 
      "id": "102",
-     "title": "a title",
-     "price": 55 
+     "title": "Civic",
+     "img":"https://www.honda.co.uk/content/dam/local/uk/cars/civic-mmc-2026-offer-images/Civic-MMC-YM26-Elegance-UK_f34.png/jcr:content/renditions/m_r_w.webp",
+     "price": "55" 
     },
     { 
      "id": "103",
-     "title": "a title",
-     "price": 44 
-    },{ 
+     "title": "HR-V",
+     "img":"https://www.honda.co.uk/content/dam/local/uk/cars/homepage/HRV_MMC_f34_RT.png/jcr:content/renditions/m_r_w.webp",
+     "price": "48" 
+    },
+    { 
      "id": "104",
-     "title": "a title",
-     "price": 35 
-    },{ 
+     "title": "ZR-V",
+     "img":"https://www.honda.co.uk/content/dam/local/uk/cars/homepage/ZRV_eHEV_f34_RT.png/jcr:content/renditions/m_r_w.webp",
+     "price": "35"
+    },
+    { 
      "id": "105",
-     "title": "a title",
-     "pprice": 80 
-    },{ 
+     "title": "CR-V",
+     "img":"https://www.honda.co.uk/content/dam/local/uk/cars/homepage/CRV_eHEV_RT.png/jcr:content/renditions/m_r_w.webp",
+     "price": "65" 
+    },
+    { 
      "id": "106",
-     "title": "a title",
-     "price": 40 
+     "title": "Civic-R",
+     "img":"https://www.honda.co.uk/content/dam/local/uk/cars/homepage/TypeR_f34_f34_RT.png/jcr:content/renditions/m_r_w.webp",
+     "price": "40"
     }
   ],
   "seller": [
@@ -34,19 +42,19 @@
      "id": "201",
      "name": "alex adams",
      "img" : "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-     "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque amet cupiditate placeat assumenda laborum omnis explicabo, laudantium officiis, exercitationem laboriosam molestias tempore aut pariatur doloribus magni consequuntur eos possimus fugit?" 
+     "description": "CEO" 
     },
     { 
      "id": "202",
-     "name": "yushido yamamoto",
+     "name": "yushi yamoto",
      "img": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-     "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque amet cupiditate placeat assumenda laborum omnis explicabo, laudantium officiis, exercitationem laboriosam molestias tempore aut pariatur doloribus magni consequuntur eos possimus fugit?" 
+     "description": "Seller" 
     },
     { 
      "id": "203",
      "name": "jessica smith",
      "img" : "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-     "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque amet cupiditate placeat assumenda laborum omnis explicabo, laudantium officiis, exercitationem laboriosam molestias tempore aut pariatur doloribus magni consequuntur eos possimus fugit?"
+     "description": "Seller"
     }
   ],
   "know":[

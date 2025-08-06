@@ -5,9 +5,31 @@
 #cart{
     @apply w-[300px] h-[400px] mb-[20px] lg:mb-0 rounded-lg
 }
+#cart #pro-main-img{
+    @apply w-full h-[65%] pt-[20%]
+}
+#cart #pro-main-img img{
+    @apply w-full h-[80%]
+}
+#cart #pro-main-title{
+    @apply w-full h-[35%] pt-[20%] text-3xl flex items-center justify-around
+}
+/* seller start..................................................................*/
 #sellerCart{
     @apply w-[300px] h-[400px] mb-[20px] lg:mb-0 rounded-lg
 }
-#sellerCart img{
-    @apply w-full h-[70%]
+#sellerCart #img-div{
+    @apply w-full h-[80%] rounded-xl
+}
+#sellerCart #img-div img{
+    @apply w-full h-full rounded-lg
+}
+#sellerCart #seller-title{
+    @apply w-full h-[20%] relative
+}
+#sellerCart #seller-title #name{
+    @apply text-2xl absolute top-[10%] left-[30%]
+}
+#sellerCart #seller-title #des{
+    @apply text-xl absolute top-[60%] left-[40%]
 }

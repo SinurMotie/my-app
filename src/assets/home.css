@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 #home{
-    @apply w-full h-[4000px]
+    @apply w-full
 }
 /* header start ........................................................*/
 #header{
-    @apply w-full h-[15%] relative z-0
+    @apply w-full h-[600px] relative z-0
     lg:bg-[url('../../public/bg-main-header/bg-lg.jpg')]
     sm:bg-[url('../../public/bg-main-header/bg-md.jpg')]
     bg-[url('../../public/bg-main-header/bg-sm.jpg')]
@@ -18,15 +18,15 @@
 }
 #header button{
     @apply absolute top-[50%] left-[5%] h-[10%] rounded-lg
-    xl:w-[10%] lg:w-[12%] md:w-[15%] sm:w-[20%] w-[30%]
+    xl:w-[10%] lg:w-[12%] md:w-[15%] sm:w-[20%] w-[30%] font-medium
 }
 #header button:hover{
     @apply bg-[#797975] duration-[0.7s]
 }
 /* header end ........................................................*/
 /* body start .....................................*/
-#home section{
-    @apply w-full h-[85%]
+#home #body{
+    @apply w-full lg:h-[2300px] md:h-[2500px] sm:h-[2500px] h-[3800px]
 }
 /* body start .....................................*/
 /* products start ................................................................*/
@@ -45,11 +45,50 @@
 #home #product-main #products{
     @apply absolute top-[5%] left-[5%] w-[90%] h-[95%] pl-[10%]
     flex items-start justify-between flex-wrap overflow-hidden
-    xl:w-[80%]
+    xl:w-[80%] xl:left-[10%]
     lg:w-[90%] 
-    md:w-[85%] md:left-[5%] 
+    md:w-[85%] md:left-[7%] 
     sm:w-[96%] sm:top-[15%] sm:left-[2%] sm:pl-0 sm:h-[85%]
 }
 /* products end ................................................................*/
-
-
+/* knowledges start ....................................................*/
+#knowledge{
+    @apply w-full h-[500px] relative overflow-scroll md:overflow-hidden
+}
+#knowledge h1{
+    @apply absolute text-5xl top-[10%] sm:top-[7%] left-[5%]
+}
+#knowledge p{
+    @apply w-[75%] absolute text-2xl top-[25%] left-[5%]
+}
+/* knowledge end.............................................................*/
+/* seller start............................................................*/
+#seller-sec{
+    @apply relative w-full h-[1500px]
+    lg:h-[800px]
+    sm:h-[1000px]
+}
+#seller-sec h1{
+    @apply absolute text-5xl top-[1%] sm:top-[5%] lg:top-[7%] left-[5%]
+}
+#seller-sec #sellers{
+    @apply absolute h-[87%] top-[7%] flex items-center justify-around flex-wrap
+    xl:w-[90%] xl:left-[5%] 
+    lg:w-[100%] lg:left-[0%] lg:top-[15%] lg:h-[80%]
+    sm:top-[13%]
+}
+/* seller end..................................................................*/
+/* footer start....................................................................*/
+#footer{
+    @apply w-full h-[100px] relative
+}
+#footer #address{
+    @apply w-[100%] md:w-[50%] absolute h-full flex items-center justify-center
+}
+#footer .span-footer{
+    @apply ml-[20px]
+}
+#footer #call{
+    @apply absolute w-[50%] h-full left-[50%] md:flex items-center justify-center
+    hidden 
+}

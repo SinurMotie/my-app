@@ -5,3 +5,9 @@
 #cart{
     @apply w-[300px] h-[400px] mb-[20px] lg:mb-0 rounded-lg
 }
+#sellerCart{
+    @apply w-[300px] h-[400px] mb-[20px] lg:mb-0 rounded-lg
+}
+#sellerCart img{
+    @apply w-full h-[70%]
+}

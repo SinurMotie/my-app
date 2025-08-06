@@ -2,9 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-#content{
-  @apply w-full h-[1500px]
-}
 /* menu .........................................................................*/
 nav{
   @apply w-full h-[70px] flex relative
@@ -25,7 +22,7 @@ nav{
 }
 /* ham menu .............................................................*/
 #ham-menu{
-  @apply w-[41%] h-[200px] list-none absolute top-[50px] p-[2%] duration-[1s] z-10
+  @apply w-[41%] h-[220px] list-none absolute top-[50px] pl-[2%] pt-[4%] duration-[1s] z-10
   lg:hidden
 }
 #ham-menu li{

@@ -18,7 +18,7 @@ function Nav() {
   }
   return (
     <div>
-      <nav className='color4 txt-color'>
+      <nav className='color2 txt-color'>
         <section id='title-sec'>
           <span id='nav-title'>HONDA</span>
         </section>
@@ -32,7 +32,7 @@ function Nav() {
         <section id='ham-sec'>
          <Menu onClick={hamBtn}></Menu>
         </section>
-        <section id='ham-menu' className='color4' style={{left:`${menuLeft}%`,display:`${display}`}}>
+        <section id='ham-menu' className='color2' style={{left:`${menuLeft}%`,display:`${display}`}}>
           <L to={'/'}><li>HOME</li></L>
           <L to={'Shop'}><li>SHOP</li></L>
           <L to={'Contact'}><li>CONTACT</li></L>

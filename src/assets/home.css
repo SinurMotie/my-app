@@ -3,10 +3,10 @@
 @tailwind utilities;
 
 #home{
-    @apply w-full h-[3000px]
+    @apply w-full h-[4000px]
 }
 #header{
-    @apply w-full h-[15%] bg-red-400 relative
+    @apply w-full h-[15%] bg-red-400 relative z-0
 }
 #header h1{
     @apply absolute top-[15%] left-[5%] text-4xl
@@ -23,5 +23,25 @@
     @apply w-full h-[85%]
 }
 #home #product-main{
-    @apply w-full h-[40%] bg-green-800
+    @apply w-full h-[1760px] lg:h-[1000px] sm:h-[980px] bg-green-800 relative
 }
+#home #product-main h1{
+    @apply absolute text-5xl top-[2%] sm:top-[7%] left-[5%]
+}
+#product-display-md{
+    @apply md:block hidden
+}
+.product-display{
+    @apply hidden lg:block
+}
+#home #product-main #products{
+    @apply absolute top-[5%] left-[5%] w-[90%] h-[95%] pl-[10%]
+    flex items-start justify-between flex-wrap overflow-hidden bg-blue-800
+    xl:w-[80%]
+    lg:w-[90%] 
+    md:w-[85%] md:left-[5%] 
+    sm:w-[96%] sm:top-[15%] sm:left-[2%] sm:pl-0 sm:h-[85%]
+}
+
+
+

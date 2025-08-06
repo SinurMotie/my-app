@@ -37,8 +37,8 @@ function Nav() {
           <L to={'/'}><li>HOME</li></L>
           <L to={'Shop'}><li>SHOP</li></L>
           <L to={'Contact'}><li>CONTACT</li></L>
-          <L to={'ShopCard'}><li><ShoppingCart></ShoppingCart><span>SHOPPING-CART</span></li></L>
-          <L to={'Profile'}><li><User2></User2><span>PROFILE</span></li></L>
+          <L to={'ShopCard'}><li><ShoppingCart></ShoppingCart><span className='menu-span'>SHOPPING-CART</span></li></L>
+          <L to={'Profile'}><li><User2></User2><span className='menu-span'>PROFILE</span></li></L>
         </section>
       </nav>
     </div>

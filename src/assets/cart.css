@@ -3,5 +3,5 @@
 @tailwind utilities;
 
 #cart{
-    @apply w-[300px] h-[400px] bg-purple-700
+    @apply w-[300px] h-[400px] mb-[20px] lg:mb-0 bg-purple-700
 }

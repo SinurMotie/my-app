@@ -23,16 +23,12 @@ nav{
   lg:hidden
 }
 #ham-menu{
-  @apply w-[45%] h-[200px] list-none absolute top-[50px] p-[2%]
+  @apply w-[230px] h-[200px] list-none absolute top-[50px] p-[2%] z-10
   lg:hidden
-  md:w-[30%]
 }
 #ham-menu li{
-  @apply w-full h-[20%]
+  @apply w-full h-[20%] flex items-center
 }
-#ham-menu .menu-icons{
-  @apply flex items-center
-}
-#ham-menu .menu-icons span{
+#ham-menu .menu-span{
   @apply ml-[10px]
 }

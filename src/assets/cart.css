@@ -33,3 +33,16 @@
 #sellerCart #seller-title #des{
     @apply text-xl absolute top-[60%] left-[40%]
 }
+/* product cart..........................................................................*/
+#pro-cart{
+    @apply m-[20px] rounded-xl relative w-[300px] h-[400px]
+}
+#pro-cart img{
+    @apply absolute w-full h-[75%] rounded-lg
+}
+#pro-cart #title{
+    @apply absolute text-3xl top-[82%] left-[10%]
+}
+#pro-cart #price{
+    @apply absolute text-3xl top-[82%] left-[70%]
+}

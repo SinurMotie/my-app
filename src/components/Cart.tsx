@@ -5,7 +5,7 @@ function Cart({title,price,img}: any) {
   return (
     <div id='cart' className='color2'>
       <Link to='/ProductItem'>
-        <div id='pro-main-img'>
+      <div id='pro-main-img'>
         <img src={img} alt="" />
       </div>
       <div id='pro-main-title'>

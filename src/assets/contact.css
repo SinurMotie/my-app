@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#contact-page{
+    @apply w-full h-[800px] pt-[20%]
+    xl:h-[1100px] lg:h-[850px] md:h-[650px] 
+    md:p-[10%] sm:pl-[15%] sm:pt-[10%]
+}
+#contact-sec{
+    @apply md:w-[100%] sm:w-[80%] w-[100%] h-[75%] grid grid-cols-10 grid-rows-10 rounded-xl
+}
+#contact-sec form{
+    @apply md:col-span-5 col-span-10 row-span-10 rounded-lg pl-[10%] pt-[5%]
+}
+#contact-sec form input{
+    @apply w-[80%] h-[50px] rounded-lg m-[3%] p-[2%] 
+    lg:h-[50px] md:h-[30px]
+}
+#contact-sec form textarea{
+    @apply w-[80%] h-[150px] rounded-lg m-[3%] p-[3%]
+    lg:h-[150px] md:h-[130px]
+}
+#contact-sec form button{
+    @apply w-[30%] h-[40px] rounded-md m-[3%] 
+    lg:w-[20%]
+}
+#contact-sec form button:hover{
+    @apply bg-[#797975] duration-[0.7s] 
+}
+#contact-sec div{
+    @apply col-span-5 row-span-10 col-start-6 hidden md:block bg-no-repeat rounded-lg
+    lg:bg-[url(../../public/bg-main-header/contact.jpg)]
+    md:bg-[url(../../public/bg-main-header/contact-md.jpg)]
+}

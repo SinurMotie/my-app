@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#shop-card{
+    @apply w-full h-full
+}
+#carts{
+    @apply w-full min-h-[500px] flex items-center justify-around flex-wrap
+}
+#pay{
+    @apply w-full h-[100px] relative 
+}
+#pay button{
+    @apply w-[100px] h-[45px] text-lg rounded-sm top-[30%] left-[5%] absolute bg-[#5e5e5b]
+}
+#pay button:hover{
+    @apply duration-[0.7s] bg-[#6e6e6c]
+}
+#pay p{
+    @apply absolute top-[40%]
+    xl:left-[15%]
+    lg:left-[18%] 
+    md:left-[21%] md:text-xl 
+    sm:left-[25%]
+    left-[33%] text-base
+}
+/* shop cart item ...............................................*/
+#shop-cart-item{
+    @apply w-[300px] h-[400px] mt-[50px] bg-red-700
+}

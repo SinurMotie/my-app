@@ -22,7 +22,12 @@ function ProductItem() {
             <div className="row_one"><span>{myProduct? myProduct.title : 'none'}</span></div>
             <div className="row_one"><span>$ {myProduct? myProduct.price : 'none'}k</span></div>
             <div className="row_two"><p>{myProduct? myProduct.des : 'none'}</p></div>
-            <button>Add-Cart</button>
+            <button style={{display:'none'}}>Add-Cart</button>
+            <div id='count-btn'>
+              <span>-</span>
+              <span style={{backgroundColor:'#6e6e6c'}}>{myProduct? myProduct.count : 'none'}</span>
+              <span>+</span>  
+            </div>
           </section>
         </div>
         <div id="img">

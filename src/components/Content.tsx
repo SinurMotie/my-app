@@ -16,7 +16,7 @@ function Content() {
         <R path='Contact' element={<Contact/>}></R>
         <R path='ShopCard' element={<ShopCard/>}></R>
         <R path='Profile' element={<Profile/>}></R>
-        <R path='ProductItem' element={<ProductItem/>}></R>
+        <R path='/:id' element={<ProductItem/>}></R>
       </Routes>
     </div>
   )

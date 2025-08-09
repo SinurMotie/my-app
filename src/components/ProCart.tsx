@@ -1,10 +1,10 @@
 import React from 'react'
 import '../assets/cart.css'
 import { Link } from 'react-router-dom'
-function ProCart({title,price,img}: any) {
+function ProCart({title,price,img,id}: any) {
   return (
     <div id='pro-cart' className='color2'>
-        <Link to='/ProductItem'>
+        <Link to={`/${id}`}>
         <div id='product-div' className='txt-color'>
             <img src={img} alt="" />
             <span id='title'>{title}</span>

@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.display{
+    @apply hidden
+}
+#profile{
+    @apply w-full h-full pt-[15%]
+    md:p-[10%] sm:pl-[15%] sm:pt-[10%]
+}
+#profile #profile-status{
+    @apply md:w-[100%] sm:w-[80%] w-[100%] h-[90%] rounded-xl
+}
+/* profile-cart........................................................*/
+#profile-cart{
+    @apply w-full h-full grid grid-cols-10 grid-rows-10
+}
+#titles{
+    @apply grid grid-cols-9 grid-rows-8 col-span-10 row-span-3 text-base
+    md:col-span-5 md:row-span-10
+    lg:text-3xl
+}
+#titles section{
+    @apply col-span-3 row-span-4 
+    md:p-[10%] pt-[15%] pl-[7%]
+    md:col-span-9 md:row-span-2
+}
+#titles section:first-of-type{
+    @apply flex items-center justify-start 
+    col-span-9 row-span-4
+    md:col-span-9 md:row-span-2
+    p-[10%]
+}
+#titles section:first-of-type span{
+    @apply ml-[3%]
+}
+#status{
+    @apply col-span-10 row-span-7 
+    md:col-span-5 md:row-span-10
+}
+/* post code............................................*/
+#status #post-code{
+    @apply w-full h-full text-2xl relative
+    xl:text-4xl
+    lg:text-2xl
+    md:text-xl
+}
+#status #post-code p:first-of-type{
+    @apply absolute top-[20%] left-[10%]
+}
+#code{
+    @apply absolute top-[40%] left-[5%]
+}
+/* address .....................................................*/
+#status #address-sec{
+    @apply w-full h-full relative
+    xl:text-4xl
+    lg:text-2xl
+    md:text-xl
+}
+#status #address-sec p:first-of-type{
+    @apply absolute top-[15%] 
+    md:left-[10%]
+    left-[15%]
+}
+#status #address-sec #address{
+    @apply absolute top-[25%]
+    left-[5%]
+}
+#status #address-sec textarea{
+    @apply absolute w-[80%] h-[150px] rounded-xl p-[3%]
+    lg:h-[200px] md:top-[45%] md:left-0
+    left-[10%] top-[40%]
+}
+#status #address-sec button{
+    @apply absolute rounded-xl
+    xl:h-[80px] xl:w-[200px] xl:top-[80%]
+    lg:h-[65px] lg:w-[140px] lg:top-[85%]
+    md:top-[85%] md:left-0
+    h-[45px] w-[100px] top-[80%] left-[10%]
+}
+#status #address-sec button:hover{
+    @apply bg-[#797975] duration-[0.7s] 
+}
+/* password ..............................................................*/
+#password{
+    @apply w-full h-full relative
+}
+#password p{
+    @apply absolute top-[5%] left-[10%] text-2xl 
+    md:top-[15%] md:left-[0%]
+}
+#password #current{
+    @apply absolute h-[50px] top-[20%] left-[10%] text-2xl rounded-lg pl-[20px]
+    md:top-[30%] md:left-[0%] lg:w-[350px] xl:h-[60px]
+}
+#password #new{
+    @apply absolute h-[50px] top-[40%] left-[10%] text-2xl rounded-lg pl-[20px]
+    md:top-[50%] md:left-[0%] lg:w-[350px] xl:h-[60px]
+}
+#password button{
+    @apply absolute rounded-xl
+    xl:h-[80px] xl:w-[150px] xl:top-[65%] xl:text-2xl
+    lg:h-[45px] lg:w-[120px] lg:top-[65%]
+    md:top-[65%] md:left-0
+    h-[45px] w-[100px] top-[60%] left-[10%]
+}
+/* Login start......................................................................*/
+#login{
+    @apply h-full pt-[6%]
+    md:w-[50%] md:ml-[24%]
+    sm:w-[60%] sm:ml-[20%]
+    w-[70%] ml-[15%]
+}
+#login h1{
+    @apply w-full h-[15%] font-medium
+    xl:text-6xl
+    lg:text-5xl lg:pl-[39%]
+    md:text-4xl md:pl-[38%]
+    sm:pl-[33%]
+    text-4xl pt-[2%] pl-[34%]
+}
+#login form{
+    @apply w-full h-[80%] grid grid-cols-12 grid-rows-12
+}
+#login form input{
+    @apply pl-[2%] rounded-lg text-black col-span-12 row-span-2 h-[50px] mt-[7%] 
+    xl:ml-[28%] xl:w-[50%]
+    lg:ml-[25%] lg:w-[60%]
+    md:w-[80%] md:ml-[15%]
+}
+#login form input:first-of-type{
+    @apply row-span-3 lg:mt-[12%] 
+}
+#login form button{
+    @apply rounded-lg col-span-12 row-span-2 w-[100px] h-[50px] mt-[15%] 
+    xl:ml-[43%] xl:mt-[10%]
+    lg:ml-[42%] lg:mt-[13%]
+    md:ml-[37%] md:mt-[18%]
+    sm:ml-[30%] sm:mt-[12%]
+    ml-[32%] bg-[#5e5e5b]
+}
+#login form button:hover{
+    @apply bg-[#6e6e6c] duration-[0.7s] 
+}
+#login form p{
+    @apply col-span-12 row-span-2 mt-[13%] 
+    xl:ml-[47%] xl:mt-[10%]
+    lg:ml-[48%] lg:mt-[18%]
+    md:ml-[45%] md:mt-[25%]
+    sm:ml-[39%] ml-[40%]
+}
+#login form .errors{
+    @apply col-span-12 row-span-1 w-full pt-[1%] 
+    xl:mt-[3%] lg:mt-[5%] pl-[47%]
+}
+/* Sign-in start........................................................................*/
+#sign{
+    @apply h-full
+    md:w-[50%] md:ml-[24%]
+    sm:w-[60%] sm:ml-[20%]
+    w-[70%] ml-[15%]
+}
+#sign h1{
+    @apply w-full h-[15%] font-medium
+    xl:text-6xl
+    lg:text-5xl
+    md:text-4xl md:pl-[32%]
+    sm:pl-[26%]
+    text-4xl pt-[2%] pl-[27%]
+}
+#sign form{
+    @apply w-full h-[80%] grid grid-cols-12 grid-rows-12
+}
+#sign form input{
+    @apply pl-[2%] rounded-lg text-black col-span-12 row-span-2 h-[50px] mt-[7%] 
+    xl:ml-[25%] xl:w-[50%]
+    lg:ml-[20%] lg:w-[60%]
+    md:w-[80%] md:ml-[10%]
+}
+#sign form button{
+    @apply rounded-lg col-span-12 row-span-2 w-[100px] h-[50px] mt-[7%] 
+    xl:ml-[40%] lg:ml-[35%] md:ml-[32%] md:mt-[10%]
+    sm:ml-[28%] ml-[32%] bg-[#5e5e5b]
+}
+#sign form button:hover{
+    @apply bg-[#6e6e6c] duration-[0.7s] 
+}
+#sign form p{
+    @apply col-span-12 row-span-2 mt-[7%] 
+    xl:ml-[45%] lg:ml-[42%] md:ml-[42%] md:mt-[10%] sm:ml-[40%] ml-[42%]
+}
+#sign form .errors{
+    @apply w-full h-[50px] pt-[10px] ml-[0%]
+    md:ml-[25%] 
+    xl:mt-[3%] lg:mt-[5%]
+}

@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#container{
+    @apply w-full h-[800px] pt-[5%] sm:pl-[15%] lg:pl-[10%] xl:pl-[15%] md:pl-[0]
+}
+#item{
+    @apply  w-full h-full rounded-xl
+    sm:w-[75%] sm:h-[95%] md:w-[100%] lg:w-[90%] xl:w-[80%] md:h-[60%] grid grid-cols-12 grid-rows-10
+}
+#item #img{
+    @apply 
+    md:col-span-8 md:row-span-10
+    col-span-12 row-span-4
+}
+#item #img img{
+    @apply w-full h-full
+}
+#item #information{
+    @apply 
+    md:col-span-4 md:pl-[5%] md:row-span-10
+    col-span-12 row-span-8 row-start-5
+}
+#item #information #info-grid{
+    @apply w-full h-full grid grid-cols-12 grid-rows-12 relative
+}
+#item #information #info-grid .row_one{
+    @apply w-full h-full col-span-12 row-span-2 relative
+}
+#item #information #info-grid .row_one span{
+    @apply absolute top-[25%] left-[5%] text-2xl
+}
+#item #information #info-grid .row_two{
+    @apply w-full h-full col-span-full overflow-scroll row-span-5 relative
+    lg:overflow-hidden
+}
+#item #information #info-grid .row_two p{
+    @apply absolute top-[10%] left-[2%]
+}
+#item #information #info-grid button{
+    @apply w-[100px] h-[50px] absolute rounded-xl top-[75%] left-[5%] bg-[#5e5e5b]
+    md:top-[80%]
+}
+#item #information #info-grid button:hover{
+    @apply bg-[#6e6e6c] duration-[0.7s] 
+}

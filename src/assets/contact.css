@@ -23,10 +23,10 @@
 }
 #contact-sec form button{
     @apply w-[30%] h-[40px] rounded-md m-[3%] 
-    lg:w-[20%]
+    lg:w-[20%] bg-[#5e5e5b]
 }
 #contact-sec form button:hover{
-    @apply bg-[#797975] duration-[0.7s] 
+    @apply bg-[#6e6e6c] duration-[0.7s] 
 }
 #contact-sec div{
     @apply col-span-5 row-span-10 col-start-6 hidden md:block bg-no-repeat rounded-lg

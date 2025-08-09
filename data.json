@@ -1,40 +1,46 @@
 {
-  "mainCars": [
+  "main-cars": [
     {
       "id": "101",
       "title": "Jazz",
       "img": "https://www.honda.co.uk/content/dam/central/cars/jazz-hybrid/mmc-24ym/Honda-jazz-hybrid-popular-01-1024x576.png/_jcr_content/renditions/c3.png",
-      "price": "60"
+      "price": "60",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "102",
       "title": "Civic",
       "img": "https://www.honda.co.uk/content/dam/local/uk/cars/civic-mmc-2026-offer-images/Civic-MMC-YM26-Elegance-UK_f34.png/jcr:content/renditions/m_r_w.webp",
-      "price": "55"
+      "price": "55",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "103",
       "title": "HR-V",
       "img": "https://www.honda.co.uk/content/dam/local/uk/cars/homepage/HRV_MMC_f34_RT.png/jcr:content/renditions/m_r_w.webp",
-      "price": "48"
+      "price": "48",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "104",
       "title": "ZR-V",
       "img": "https://www.honda.co.uk/content/dam/local/uk/cars/homepage/ZRV_eHEV_f34_RT.png/jcr:content/renditions/m_r_w.webp",
-      "price": "35"
+      "price": "35",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "105",
       "title": "CR-V",
       "img": "https://www.honda.co.uk/content/dam/local/uk/cars/homepage/CRV_eHEV_RT.png/jcr:content/renditions/m_r_w.webp",
-      "price": "65"
+      "price": "65",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "106",
       "title": "Civic-R",
       "img": "https://www.honda.co.uk/content/dam/local/uk/cars/homepage/TypeR_f34_f34_RT.png/jcr:content/renditions/m_r_w.webp",
-      "price": "40"
+      "price": "40",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     }
   ],
   "seller": [
@@ -92,69 +98,108 @@
       "id": "301",
       "title": "HR-V",
       "img": "https://hondanews.eu/image/cars/thumb/364072/1_20/5?v=2",
-      "price": "60"
+      "price": "60",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "302",
       "title": "Civic",
       "img": "https://hondanews.eu/image/cars/thumb/153134/20_20/13?v=2",
-      "price": "70"
+      "price": "70",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "303",
       "title": "CR-V",
       "img": "https://hondanews.eu/image/cars/thumb/492918/20_20/13?v=2",
-      "price": "81"
+      "price": "81",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "304",
       "title": "FR-V",
       "img": "https://hondanews.eu/image/cars/thumb/139713/1_20/5?v=2",
-      "price": "38"
+      "price": "38",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "305",
       "title": "Civic-R",
       "img": "https://hondanews.eu/image/cars/thumb/410545/1_20/5?v=2",
-      "price": "65"
+      "price": "65",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "306",
       "title": "CR-Z",
       "img": "https://hondanews.eu/image/cars/thumb/139716/1_20/5?v=2",
-      "price": "47"
+      "price": "47",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "307",
       "title": "Civic-2011",
       "img": "https://hondanews.eu/image/cars/thumb/100278/20_20/13?v=2",
-      "price": "61"
+      "price": "61",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "308",
       "title": "Civic-Tourer",
       "img": "https://hondanews.eu/image/cars/thumb/57534/20_20/13?v=2",
-      "price": "53"
+      "price": "53",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "309",
       "title": "Claritty",
       "img": "https://hondanews.eu/image/cars/thumb/107008/1_20/5?v=2",
-      "price": "49"
+      "price": "49",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "310",
       "title": "Jazz",
       "img": "https://hondanews.eu/image/cars/thumb/139698/1_20/5?v=2",
-      "price": "75"
+      "price": "75",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     },
     {
       "id": "311",
       "title": "Accord",
       "img": "https://hondanews.eu/image/cars/thumb/139698/1_20/5?v=2",
-      "price": "56"
+      "price": "56",
+      "des" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident id quos possimus adipisci, alias sed accusantium? Voluptatem deserunt aspernatur assumenda ad rerum sequi harum, officiis voluptatum. Neque repellat veritatis explicabo!"
     }
   ],
   "comments": [],
-  "users":[]
+  "users": [
+    {
+      "id": "4bb6",
+      "name": "eeeeeeeeeeee",
+      "email": "kuroshmotie@gmail.com",
+      "password": "123456789",
+      "confirmPass": "123456789",
+      "order": [],
+      "address": ""
+    },
+    {
+      "id": "d077",
+      "name": "eeeeeee",
+      "email": "kuroshmotie@gmail.com",
+      "password": "1234567",
+      "confirmPass": "1234567",
+      "order": [],
+      "address": ""
+    },
+    {
+      "id": "92ba",
+      "name": "eeee",
+      "email": "kuroshmotie@gmail.com",
+      "password": "12345",
+      "confirmPass": "12345",
+      "order": [],
+      "address": ""
+    }
+  ]
 }

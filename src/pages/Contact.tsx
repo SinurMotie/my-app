@@ -59,7 +59,7 @@ function Contact() {
           onBlur={formik.handleBlur} 
           placeholder='Message'/>
           {formik.touched.Message && formik.errors.Message ? <p style={{marginLeft:'20px',color:'white'}}>{formik.errors.Message}</p> : null}
-          <button type='submit' className='color1'>SEND</button>
+          <button type='submit' className='txt-color'>SEND</button>
         </form>
         <div></div>
       </section>

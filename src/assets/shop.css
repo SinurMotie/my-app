@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 #shop-content{
-    @apply w-full xl:h-[1500px] lg:h-[2000px] md:h-[2500px] h-[5000px] pt-[5%]
+    @apply w-full h-full pt-[5%]
 }
 #shop-grid{
     @apply w-full h-[95%] flex items-center justify-around flex-wrap

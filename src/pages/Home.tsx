@@ -15,7 +15,7 @@ function Home() {
   }
   useEffect(()=>{
     Promise.all([
-      axios.get('/mainCars'),
+      axios.get('/main-cars'),
       axios.get('/seller'),
       axios.get('/know')
     ]).then(

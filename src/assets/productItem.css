@@ -46,11 +46,11 @@
     @apply bg-[#6e6e6c] duration-[0.7s] 
 }
 #item #information #info-grid #count-btn{
-    @apply w-[200px] h-[50px] absolute rounded-xl top-[75%] left-[5%] bg-[#5e5e5b]
-    md:top-[80%] grid grid-cols-3 grid-rows-1
+    @apply w-[300px] h-[50px] absolute rounded-xl top-[85%] left-[5%] bg-[#5e5e5b]
+    md:top-[80%] relative
 }
 #item #information #info-grid #count-btn span{
-    @apply col-span-1 row-span-1 pl-[40%] pt-[18%] bg-[#5e5e5b]
+    @apply w-[100px] h-full absolute  bg-[#5e5e5b] flex items-center justify-center
 }
 #item #information #info-grid #count-btn span:hover{
     @apply duration-[0.7s] bg-[#6e6e6c]

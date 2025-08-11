@@ -1,19 +1,40 @@
 import axios from 'axios';
 import { useFormik } from 'formik'
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import * as yup from 'yup';
 import '../assets/profile.css'
+import { useNavigate } from 'react-router';
+import { useSelector } from 'react-redux';
+import { RootState } from '../Redux-store/ReduxStore';
+import { useDispatch } from 'react-redux';
+import { click, clickPayload } from '../slices/SliceDisplayOne';
 function Sign() {
-    const form =useFormik({
+  const selector2 = useSelector((state:RootState)=> state.display.block);
+  const dispatch = useDispatch();
+  //user
+  const [users , setUsers] = useState<any[]>([]);
+  let navi = useNavigate();
+  useEffect(()=>{
+    axios.get('/users').then((res) => setUsers(res.data)).catch((err) => console.log(err));
+  },[users.length])
+  const form =useFormik({
       initialValues:{
         name:"",
         email:"",
         password: "",
         confirmPass:"",
         order:[],
-        address:""
+        address:"",
       },onSubmit:(values)=>{
-        axios.post('/users',values,).then((i) => console.log(i.status)).catch((err) => console.log(err))
+        for (let index = 0; index < users.length ; index++) {
+          if (users[index].name !== form.values.name && users[index].password !== form.values.password ) {
+            axios.post('/users',values).then((i) => console.log(`'its ok' : ${i.status}`)).catch((err) => console.log(`'its not ok' : ${err.status}`))
+            navi('/')
+            dispatch(clickPayload('none'))
+            sessionStorage.setItem('status','isActive')
+            break
+          }
+       }
       },validationSchema: yup.object({
         name : yup.string().max(15 , 'most be 15 characters or less').required('Required'),
         email : yup.string().email('Invalid Email').required('Required'),
@@ -22,7 +43,7 @@ function Sign() {
       })
     })
   return (
-    <div id='sign' className='txt-color' style={{display:'none'}}>
+    <div id='sign' className='txt-color' style={{display: selector2}}>
         <h1>Sign-in</h1>
         <form onSubmit={form.handleSubmit}>
         <input 
@@ -62,7 +83,7 @@ function Sign() {
           placeholder='Confirm-Password' />
         {form.touched.confirmPass && form.errors.confirmPass ? <p className='errors'>must be a match with password</p> : null}
         <button type='submit'>Sign-in</button>
-        <p>Login</p>  
+        <p onClick={()=> dispatch(click())}>Login</p>  
         </form>
     </div>
   )

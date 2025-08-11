@@ -1,9 +1,6 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-.display{
-    @apply hidden
-}
 #profile{
     @apply w-full h-full pt-[15%]
     md:p-[10%] sm:pl-[15%] sm:pt-[10%]
@@ -167,7 +164,7 @@
     lg:text-5xl
     md:text-4xl md:pl-[32%]
     sm:pl-[26%]
-    text-4xl pt-[2%] pl-[27%]
+    text-4xl pt-[5%] pl-[27%]
 }
 #sign form{
     @apply w-full h-[80%] grid grid-cols-12 grid-rows-12

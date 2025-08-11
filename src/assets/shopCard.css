@@ -5,11 +5,14 @@
 #shop-card{
     @apply w-full h-full
 }
+#shop-message{
+    @apply w-full min-h-[500px] text-4xl flex items-center justify-around
+}
 #carts{
     @apply w-full min-h-[500px] flex items-center justify-around flex-wrap
 }
 #pay{
-    @apply w-full h-[100px] relative 
+    @apply w-full h-[100px] mt-[40px] relative 
 }
 #pay button{
     @apply w-[100px] h-[45px] text-lg rounded-sm top-[30%] left-[5%] absolute bg-[#5e5e5b]
@@ -27,5 +30,26 @@
 }
 /* shop cart item ...............................................*/
 #shop-cart-item{
-    @apply w-[300px] h-[400px] mt-[50px] bg-red-700
+    @apply w-[380px] h-[570px] mt-[50px] rounded-xl
+}
+#shop-cart-item img{
+    @apply w-full h-[65%]
+}
+#shop-cart-item #title{
+    @apply w-full h-[20%] flex items-center justify-between
+}
+#shop-cart-item #title p{
+    @apply inline-block text-3xl
+}
+#shop-cart-item #title p:first-of-type{
+    @apply ml-[20px]
+}
+#shop-cart-item #title p:last-of-type{
+    @apply mr-[20px]
+}
+#shop-cart-item #numberOf{
+    @apply w-full h-[15%] flex items-center justify-between text-4xl
+}
+#shop-cart-item #numberOf span{
+    @apply w-[100px] h-full pt-[5%] flex justify-center
 }

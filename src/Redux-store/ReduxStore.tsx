@@ -1,8 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import displayReducer from '../slices/SliceDisplayOne'
+import statusReducer from '../slices/SliceStatus'
+import userIdReducer from '../slices/SliceLogin'
 export const Storage = configureStore({
     reducer:{
         display: displayReducer,
+        status : statusReducer,
+        userId : userIdReducer
     }
 })
 export type RootState = ReturnType<typeof Storage.getState>;

@@ -12,6 +12,7 @@ function Sign() {
   const selector2 = useSelector((state:RootState)=> state.display.block);
   const dispatch = useDispatch();
   //user
+  let [myuser,setMyUser] = useState<any>([]);
   const [users , setUsers] = useState<any[]>([]);
   let navi = useNavigate();
   useEffect(()=>{
@@ -29,9 +30,6 @@ function Sign() {
         for (let index = 0; index < users.length ; index++) {
           if (users[index].name !== form.values.name && users[index].password !== form.values.password ) {
             axios.post('/users',values).then((i) => console.log(`'its ok' : ${i.status}`)).catch((err) => console.log(`'its not ok' : ${err.status}`))
-            navi('/')
-            dispatch(clickPayload('none'))
-            sessionStorage.setItem('status','isActive')
             break
           }
        }
@@ -42,8 +40,16 @@ function Sign() {
         confirmPass : yup.string().oneOf([yup.ref('password')]).required('Required')
       })
     })
+    const formclick = ()=>{
+          for (let index = 0; index < users.length ; index++) {
+              if (users[index].name !== form.values.name && users[index].password !== form.values.password ) {
+                sessionStorage.setItem('status','sign-in')
+                dispatch(clickPayload('none'))
+                navi('/')
+          }
+    }}
   return (
-    <div id='sign' className='txt-color' style={{display: selector2}}>
+    <div id='sign' className='txt-color' style={{display: sessionStorage.length > 0 ? 'none' : selector2}}>
         <h1>Sign-in</h1>
         <form onSubmit={form.handleSubmit}>
         <input 
@@ -82,7 +88,7 @@ function Sign() {
           onBlur={form.handleBlur} 
           placeholder='Confirm-Password' />
         {form.touched.confirmPass && form.errors.confirmPass ? <p className='errors'>must be a match with password</p> : null}
-        <button type='submit'>Sign-in</button>
+        <button type='submit' onClick={formclick}>Sign-in</button>
         <p onClick={()=> dispatch(click())}>Login</p>  
         </form>
     </div>

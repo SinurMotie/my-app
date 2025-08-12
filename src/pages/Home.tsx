@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React, { use, useEffect, useState } from 'react'
 import '../assets/home.css'
 import Cart from '../components/Cart'
 import { Link } from 'react-router-dom'
@@ -17,7 +17,7 @@ function Home() {
     Promise.all([
       axios.get('/main-cars'),
       axios.get('/seller'),
-      axios.get('/know')
+      axios.get('/know'),
     ]).then(
       axios.spread((carsref,sellerref,setknow)=>{
         setcart(carsref.data)
@@ -25,8 +25,52 @@ function Home() {
         setKnowledge(setknow.data)
       })).catch((err) => console.log(err))
      },[])
+     // get sessionStorage value
+     const[signUsers,setUsers]=useState<any[]>([]);
+     const[loginUsers,setLogin]=useState<any[]>([])
+     const[loginUser,setLoginUser]=useState<any[]>([])
+     const[status,setStatus]=useState<any>();
+      useEffect(()=>{
+          setTimeout(()=>{
+        if (sessionStorage.length > 0) {
+          let s = sessionStorage.getItem('status');
+        if ( s === 'sign-in') {
+          asyFuncSign()
+        }
+        else {
+          asyFuncLogin()
+        }
+      }
+     },300)},[signUsers.length | loginUsers.length])
+     // async function for sign in
+     const asyFuncSign = async ()=>{
+      try{
+        const res = await axios.get('/users');
+        const fetchedUsers = res.data;
+        setUsers(fetchedUsers);
+        const last = fetchedUsers.at(-1).id;
+        sessionStorage.setItem('status',last)
+        //setStatus(last ?? null)
+      }catch(err){console.log(err)}
+     }
+     const asyFuncLogin = async ()=>{
+      try{
+        const user = await axios.get('/users');
+        const login = await axios.get('/login');
+        const fetchLogin = login.data;
+        const fetchUser = user.data;
+        setLogin(fetchUser)
+        setLoginUser(fetchLogin)
+        console.log(loginUser)
+        for (let index = 0; index < loginUsers.length; index++) {
+          if (loginUsers[index].password == loginUser[0].PASS && loginUsers[index].email == loginUser[0].EMAIL) {
+            const id = loginUsers[index].id
+            sessionStorage.setItem('status',id)
+          }
+        }
+      }catch{console.log('no')}
+     }
      let knowrndom = knowledge[numRandom];
-     console.log(numRandom)
   return (
     <div id='home' className='color1 txt-color'>
       <header id='header'>

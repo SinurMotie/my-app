@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 #profile{
-    @apply w-full h-full pt-[15%]
+    @apply w-full h-[1000px] pt-[15%]
     md:p-[10%] sm:pl-[15%] sm:pt-[10%]
 }
 #profile #profile-status{
@@ -10,96 +10,100 @@
 }
 /* profile-cart........................................................*/
 #profile-cart{
-    @apply w-full h-full grid grid-cols-10 grid-rows-10
+    @apply w-full h-full flex items-start justify-start relative
 }
 #titles{
-    @apply grid grid-cols-9 grid-rows-8 col-span-10 row-span-3 text-base
-    md:col-span-5 md:row-span-10
+    @apply grid grid-cols-9 grid-rows-8 text-base w-full h-[30%]
+    lg:w-[50%] lg:h-full
     lg:text-3xl
 }
 #titles section{
-    @apply col-span-3 row-span-4 
-    md:p-[10%] pt-[15%] pl-[7%]
-    md:col-span-9 md:row-span-2
+    @apply col-span-3 row-span-4 pt-[15%] pl-[7%]
+    lg:p-[10%] md:pl-[15%]
+    lg:col-span-9 lg:row-span-2
 }
 #titles section:first-of-type{
     @apply flex items-center justify-start 
     col-span-9 row-span-4
-    md:col-span-9 md:row-span-2
+    lg:col-span-9 lg:row-span-2
     p-[10%]
 }
 #titles section:first-of-type span{
     @apply ml-[3%]
 }
-#status{
-    @apply col-span-10 row-span-7 
-    md:col-span-5 md:row-span-10
-}
 /* post code............................................*/
-#status #post-code{
-    @apply w-full h-full text-2xl relative
+#post-code{
+    @apply text-2xl w-full h-[70%] top-[25%] left-0
+    lg:w-[50%] lg:h-full lg:top-0 lg:left-[50%] absolute
     xl:text-4xl
     lg:text-2xl
     md:text-xl
 }
-#status #post-code p:first-of-type{
-    @apply absolute top-[20%] left-[10%]
+#post-con{
+    @apply  w-full h-full relative
+}
+#post-code p:first-of-type{
+    @apply absolute top-[20%] lg:left-[5%] left-[10%]
 }
 #code{
-    @apply absolute top-[40%] left-[5%]
+    @apply absolute top-[40%] lg:left-[0%] left-[10%]
 }
 /* address .....................................................*/
-#status #address-sec{
-    @apply w-full h-full relative
+#address-sec{
+    @apply w-full h-[70%] top-[25%] left-0
+    lg:w-[50%] lg:h-full lg:top-0 lg:left-[50%] absolute
     xl:text-4xl
     lg:text-2xl
     md:text-xl
 }
-#status #address-sec p:first-of-type{
+#address-con{
+    @apply  w-full h-full relative
+}
+#address-sec p:first-of-type{
     @apply absolute top-[15%] 
     md:left-[10%]
     left-[15%]
 }
-#status #address-sec #address{
+#address-sec #address{
     @apply absolute top-[25%]
-    left-[5%]
+    lg:left-[5%] left-[10%] pr-[2%]
 }
-#status #address-sec textarea{
+#address-sec textarea{
     @apply absolute w-[80%] h-[150px] rounded-xl p-[3%]
-    lg:h-[200px] md:top-[45%] md:left-0
+    lg:h-[200px] md:top-[45%] lg:left-0
     left-[10%] top-[40%]
 }
-#status #address-sec button{
+#btn-address{
     @apply absolute rounded-xl
-    xl:h-[80px] xl:w-[200px] xl:top-[80%]
-    lg:h-[65px] lg:w-[140px] lg:top-[85%]
-    md:top-[85%] md:left-0
-    h-[45px] w-[100px] top-[80%] left-[10%]
+    xl:h-[70px] xl:w-[180px] xl:top-[80%]
+    lg:h-[65px] lg:w-[140px] lg:top-[80%] lg:left-0
+    md:top-[85%] md:left-[10%]
+    h-[45px] w-[100px] top-[70%] left-[10%]
 }
-#status #address-sec button:hover{
+#address-sec button:hover{
     @apply bg-[#797975] duration-[0.7s] 
 }
 /* password ..............................................................*/
-#password{
+#pass{
+    @apply absolute w-full h-[70%] top-[25%] left-0
+    lg:w-[50%] lg:h-full lg:top-0 lg:left-[50%]  
+}
+#pass-container{
     @apply w-full h-full relative
 }
-#password p{
-    @apply absolute top-[5%] left-[10%] text-2xl 
-    md:top-[15%] md:left-[0%]
-}
-#password #current{
+#current{
     @apply absolute h-[50px] top-[20%] left-[10%] text-2xl rounded-lg pl-[20px]
-    md:top-[30%] md:left-[0%] lg:w-[350px] xl:h-[60px]
+    lg:top-[30%] lg:left-[0%] lg:w-[350px] xl:h-[60px]
 }
-#password #new{
+#new{
     @apply absolute h-[50px] top-[40%] left-[10%] text-2xl rounded-lg pl-[20px]
-    md:top-[50%] md:left-[0%] lg:w-[350px] xl:h-[60px]
+    lg:top-[50%] lg:left-[0%] lg:w-[350px] xl:h-[60px]
 }
-#password button{
+#btn-pass{
     @apply absolute rounded-xl
-    xl:h-[80px] xl:w-[150px] xl:top-[65%] xl:text-2xl
-    lg:h-[45px] lg:w-[120px] lg:top-[65%]
-    md:top-[65%] md:left-0
+    xl:h-[70px] xl:w-[150px] xl:top-[65%] xl:text-2xl
+    lg:h-[45px] lg:w-[120px] lg:top-[65%] lg:left-0
+    md:top-[60%] md:left-[10%]
     h-[45px] w-[100px] top-[60%] left-[10%]
 }
 /* Login start......................................................................*/
@@ -191,4 +195,7 @@
     @apply w-full h-[50px] pt-[10px] ml-[0%]
     md:ml-[25%] 
     xl:mt-[3%] lg:mt-[5%]
+}
+.display{
+    @apply hidden
 }

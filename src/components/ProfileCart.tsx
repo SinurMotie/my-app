@@ -10,6 +10,7 @@ function ProfileCart() {
   const ref2 : any  = useRef(null);
   const[status,setStatus]=useState<any>();
   const[statusPass,setStatusPass]=useState<any>();
+  const[txtcolor,setTxt]=useState<string>('');
   const send =async (e : any)=>{
     try{
     let id = sessionStorage.getItem('status');
@@ -20,14 +21,23 @@ function ProfileCart() {
         ref1.current.value ='';    
     }
     if (e === 2) {
-     let passValue : string= ref2.current.value; 
+      if (ref2.current.value.length < 5) {
+        setStatusPass('must be least 5')
+        setTxt('red')
+      }else if (ref2.current.value.length < 5 && ref2.current.value.length < 15) {
+        setStatusPass('must be max 14')
+        setTxt('red')
+      }
+      if (ref2.current.value.length > 5 && ref2.current.value.length < 15) {
+       let passValue : string= ref2.current.value; 
         await axios.patch(`/users/${id}`,{password : passValue,confirmPass : passValue})
         setStatusPass('SUCSESSFULLY CHANGED')
+        setTxt('lightgreen')
         setTimeout(() => {
           setStatusPass('')
         }, 1000);
-        ref2.current.value ='';
-
+        ref2.current.value =''; 
+      }
     }
     }catch(err){console.log(err)}
   }
@@ -48,7 +58,6 @@ function ProfileCart() {
     LogUserinfo(id).then((res) => setProfileCart([res]))
     }
   },[profilecart.length])
-  console.log(profilecart)
   return (
     <div id='profile-cart' style={{display :`${dis}`}} className='txt-color'>
       <div id='titles'>
@@ -72,8 +81,8 @@ function ProfileCart() {
         </section>
         <section id='pass' style={{display: third}}>
           <div id='pass-container'>
-            <p>{statusPass}</p>
-            <input ref={ref2} type="text" id='new' placeholder='New-Password'/>
+            <p style={{color:txtcolor}}>{statusPass}</p>
+            <input ref={ref2} type="text" id='new' maxLength={15} minLength={5} placeholder='New-Password'/>
             <button onClick={()=>{send(2)}} name='2' className='color1' id='btn-pass'>Submit</button>
           </div>
         </section>

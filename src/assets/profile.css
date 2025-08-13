@@ -74,7 +74,7 @@
     left-[10%] top-[40%]
 }
 #btn-address{
-    @apply absolute rounded-xl
+    @apply absolute rounded-xl text-2xl
     xl:h-[70px] xl:w-[180px] xl:top-[80%]
     lg:h-[65px] lg:w-[140px] lg:top-[80%] lg:left-0
     md:top-[85%] md:left-[10%]

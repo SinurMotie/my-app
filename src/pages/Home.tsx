@@ -27,9 +27,9 @@ function Home() {
      },[])
      // get sessionStorage value
      const[signUsers,setUsers]=useState<any[]>([]);
-     const[loginUsers,setLogin]=useState<any[]>([])
-     const[loginUser,setLoginUser]=useState<any[]>([])
      const[status,setStatus]=useState<any>();
+     const[loginUser,setLoginUser]=useState<any[]>([])
+    const[loginUsers,setLogin]=useState<any[]>([])
       useEffect(()=>{
           setTimeout(()=>{
         if (sessionStorage.length > 0) {
@@ -50,10 +50,10 @@ function Home() {
         setUsers(fetchedUsers);
         const last = fetchedUsers.at(-1).id;
         sessionStorage.setItem('status',last)
-        //setStatus(last ?? null)
+        setStatus(last ?? null)
       }catch(err){console.log(err)}
      }
-     const asyFuncLogin = async ()=>{
+    const asyFuncLogin = async ()=>{
       try{
         const user = await axios.get('/users');
         const login = await axios.get('/login');
@@ -61,7 +61,6 @@ function Home() {
         const fetchUser = user.data;
         setLogin(fetchUser)
         setLoginUser(fetchLogin)
-        console.log(loginUser)
         for (let index = 0; index < loginUsers.length; index++) {
           if (loginUsers[index].password == loginUser[0].PASS && loginUsers[index].email == loginUser[0].EMAIL) {
             const id = loginUsers[index].id
@@ -69,7 +68,7 @@ function Home() {
           }
         }
       }catch{console.log('no')}
-     }
+      }
      let knowrndom = knowledge[numRandom];
   return (
     <div id='home' className='color1 txt-color'>

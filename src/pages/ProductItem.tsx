@@ -20,13 +20,6 @@ function ProductItem() {
       axios.get(`/main-cars/${paramId}`).then((res) => setMyProduct(res.data)).catch((err)=> console.log(err))  
     }
   },[])
-  /*const sendCount = ()=>{
-    if(paramId && paramId > 300 ){
-      axios.get(`/products/${paramId}`).then((res) => setMyProduct(res.data)).catch((err)=> console.log(err))  
-    }else{
-      axios.get(`/main-cars/${paramId}`).then((res) => setMyProduct(res.data)).catch((err)=> console.log(err))  
-    }
-  }*/
   console.log(myProduct)
   return (
     <div id="container" className='color1' >

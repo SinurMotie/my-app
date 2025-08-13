@@ -69,7 +69,7 @@
     lg:left-[5%] left-[10%] pr-[2%]
 }
 #address-sec textarea{
-    @apply absolute w-[80%] h-[150px] rounded-xl p-[3%]
+    @apply absolute text-black w-[80%] h-[150px] rounded-xl p-[3%]
     lg:h-[200px] md:top-[45%] lg:left-0
     left-[10%] top-[40%]
 }
@@ -91,20 +91,19 @@
 #pass-container{
     @apply w-full h-full relative
 }
-#current{
-    @apply absolute h-[50px] top-[20%] left-[10%] text-2xl rounded-lg pl-[20px]
-    lg:top-[30%] lg:left-[0%] lg:w-[350px] xl:h-[60px]
+#pass-container p{
+    @apply absolute text-2xl lg:top-[17%] lg:left-0 top-[8%] left-[10%]
 }
 #new{
-    @apply absolute h-[50px] top-[40%] left-[10%] text-2xl rounded-lg pl-[20px]
-    lg:top-[50%] lg:left-[0%] lg:w-[350px] xl:h-[60px]
+    @apply absolute h-[50px] top-[20%] left-[10%] text-2xl rounded-lg pl-[20px]
+    lg:top-[30%] lg:left-[0%] lg:w-[350px] xl:h-[60px] text-black
 }
 #btn-pass{
     @apply absolute rounded-xl
-    xl:h-[70px] xl:w-[150px] xl:top-[65%] xl:text-2xl
-    lg:h-[45px] lg:w-[120px] lg:top-[65%] lg:left-0
-    md:top-[60%] md:left-[10%]
-    h-[45px] w-[100px] top-[60%] left-[10%]
+    xl:h-[70px] xl:w-[150px] lg:top-[45%] xl:text-2xl
+    lg:h-[45px] lg:w-[120px] lg:left-0
+    md:top-[40%] md:left-[10%]
+    h-[45px] w-[100px] top-[40%] left-[10%]
 }
 /* Login start......................................................................*/
 #login{
@@ -195,7 +194,4 @@
     @apply w-full h-[50px] pt-[10px] ml-[0%]
     md:ml-[25%] 
     xl:mt-[3%] lg:mt-[5%]
-}
-.display{
-    @apply hidden
 }
